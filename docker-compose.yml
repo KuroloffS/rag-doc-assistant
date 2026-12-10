@@ -1,0 +1,26 @@
+# Qdrant server + the app. Put LLM settings in .env first (see .env.example).
+#   docker compose up --build   ->  http://localhost:8501  (Qdrant dashboard: http://localhost:6333/dashboard)
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports:
+      - "6333:6333"
+    volumes:
+      - ./qdrant-data:/qdrant/storage
+    restart: unless-stopped
+
+  app:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      INDEX_DIR: /app/index
+    volumes:
+      - ./index:/app/index
+    depends_on:
+      - qdrant
+    restart: unless-stopped

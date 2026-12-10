@@ -1,0 +1,12 @@
+index/
+qdrant-data/
+eval/results/
+.env
+.streamlit/secrets.toml
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
