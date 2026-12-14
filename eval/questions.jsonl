@@ -1,0 +1,13 @@
+{"id": "q01", "question": "How much is the monthly maintenance fee for Everyday Checking?", "reference_answer": "$6 per month.", "evidence": "monthly maintenance fee of $6"}
+{"id": "q02", "question": "How can I avoid paying the monthly fee on my checking account?", "reference_answer": "Have direct deposits of at least $500 in the month, keep an average daily balance of $1,500 or more, or be 24 or younger.", "evidence": "direct deposits totaling at least $500"}
+{"id": "q03", "question": "What does an overdraft cost and how many overdraft fees can I get in one day?", "reference_answer": "$25 per item, at most 3 fees per day.", "evidence": "overdraft fee of $25 per item"}
+{"id": "q04", "question": "What is the fee for sending an international wire?", "reference_answer": "$40.", "evidence": "International outgoing wires cost $40"}
+{"id": "q05", "question": "How long do I have to report a card transaction I didn't make?", "reference_answer": "Within 60 days of the statement date on which it first appeared.", "evidence": "within 60 days of the statement date"}
+{"id": "q06", "question": "When do I get provisional credit after reporting fraud?", "reference_answer": "Within 10 business days.", "evidence": "provisional credit within 10 business days"}
+{"id": "q07", "question": "How long does it take to get a replacement for a lost card?", "reference_answer": "5 to 7 business days, or 2 business days with $15 expedited delivery.", "evidence": "5 to 7 business days"}
+{"id": "q08", "question": "What interest rates do personal loans have?", "reference_answer": "Fixed APRs from 7.49% to 24.99%.", "evidence": "7.49% to 24.99%"}
+{"id": "q09", "question": "Can I pay off my loan early without a penalty?", "reference_answer": "Yes, there is no prepayment penalty.", "evidence": "no prepayment penalty"}
+{"id": "q10", "question": "What credit score is required to get a personal loan?", "reference_answer": "At least 640.", "evidence": "minimum credit score of 640"}
+{"id": "q11", "question": "Would the bank ever call me and ask for my one-time passcode?", "reference_answer": "No, Aurora Bank never asks for a PIN or one-time passcode by phone, text or email.", "evidence": "never ask for your full PIN or a one-time passcode"}
+{"id": "q12", "question": "How long are records kept after I close my account?", "reference_answer": "Seven years after the account is closed.", "evidence": "seven years after the account is closed"}
+{"id": "q13", "question": "Can I trade cryptocurrency in my Aurora account?", "reference_answer": null, "evidence": null}
